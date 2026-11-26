@@ -1,0 +1,14 @@
+# Terraform plugins and local state (state can contain sensitive data)
+.terraform/
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+
+# Variable files with real values
+*.tfvars
+!terraform.tfvars.example
+
+# Never commit credentials
+.env
+*.pem

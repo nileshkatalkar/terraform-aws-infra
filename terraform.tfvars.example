@@ -1,0 +1,11 @@
+# Copy this file to terraform.tfvars and edit. terraform.tfvars is ignored by Git.
+# Every value here is optional: the defaults in variables.tf already work.
+
+aws_region   = "ap-south-1"
+project_name = "devops-lab"
+docker_image = "nileshkatalkar/jenkins-flask-app:latest"
+instance_type = "t3.micro"
+
+# Optional: open SSH from your own public IP only (find it with: curl ifconfig.me)
+# ssh_cidr = ["203.0.113.25/32"]
+# key_name = "my-existing-key-pair"
